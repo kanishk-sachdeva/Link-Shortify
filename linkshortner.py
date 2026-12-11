@@ -5,7 +5,7 @@ import os, pymongo,string,random
 app = Flask(__name__, template_folder='templates')
 app.config["DEBUG"] = True
 
-myclient = pymongo.MongoClient("mongodb+srv://kanu00047:Theindian%2337@cluster0.dizvk.mongodb.net")
+myclient = pymongo.MongoClient(os.environ["MONGO_URI"])
 mydb = myclient["url"]["links"]
 
 def get_random_string(length):
