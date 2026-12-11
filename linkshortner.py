@@ -1,6 +1,6 @@
 from flask import Flask
 from flask import request, jsonify, redirect, abort, render_template, url_for
-import pymongo,string,random
+import os, pymongo,string,random
 
 app = Flask(__name__, template_folder='templates')
 app.config["DEBUG"] = True
